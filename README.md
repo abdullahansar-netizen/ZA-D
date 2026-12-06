@@ -4,7 +4,7 @@ ZARD.pk is a fashion and clothing website project built using HTML and CSS. It f
 ## Technologies Used
 - HTML
 - CSS
-- 
+  
 ## Group Members
 1. Muhammad Abdullah Ansar (26F-0537)
 2. Kaneez Fatima Chaudhary (26F-0538)
